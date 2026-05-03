@@ -1,0 +1,35 @@
+schema_version = "1.0.0"
+
+id = "xcut"
+version = "1.0.0"
+name = "XCut"
+tagline = "Cut (Ctrl+X) for the Outliner and animation editors — finally"
+maintainer = "Vincent Ilagan"
+type = "add-on"
+
+website = "https://github.com/vincentilagan/xcut"
+tags = ["Object", "Scene", "Animation"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+copyright = [
+  "2026 Vincent Ilagan",
+]
+
+[permissions]
+files = "Not required"
+network = "Not required"
+clipboard = "Not required"
+camera = "Not required"
+microphone = "Not required"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "*.pyo",
+  ".git/",
+  ".DS_Store",
+]
